@@ -1,5 +1,9 @@
 # 📰 News Reader - V2 (Web)
 
+> **Live demo:** [news-reader-web.onrender.com](https://news-reader-web.onrender.com) · **Repository:** [OlehDatsyk/news-reader-web](https://github.com/OlehDatsyk/news-reader-web)
+>
+> Hosted on Render's free plan, so the first visit after a quiet spell can take up to a minute while the service wakes up.
+
 A modern, responsive news reading web application built with **Flask**,
 **Python**, **HTML**, **CSS**, and **JavaScript**. It supports category
 filtering, keyword search, infinite scrolling, a loading animation, and a
